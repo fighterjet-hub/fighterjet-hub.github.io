@@ -1,10 +1,4 @@
 [
-{
-    "name": "Pencil keychain",
-    "pitch": "A piece of plastic shaped like a pencil that can hang on your bag",
-    "label": "handmade",
-    "image": ""
-  },
   {
     "name": "Dog keychain",
     "pitch": "A piece of plastic shaped like a dog that can hang on your bag",
@@ -22,5 +16,11 @@
     "pitch": "a keychain use to hang on backpacks/bags",
     "label": "new",
     "image": "images/book-keychain.webp"
+  },
+  {
+    "name": "Pencil keychain",
+    "pitch": "A yellow pencil-shaped keychain that clips onto your bag.",
+    "label": "new",
+    "image": "images/pencil-keychain.webp"
   }
 ]
