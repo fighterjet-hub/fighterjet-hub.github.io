@@ -3,18 +3,18 @@
     "name": "Dog keychain",
     "pitch": "A piece of plastic shaped like a dog that can hang on your bag",
     "label": "handmade",
-    "image": ""
+    "image": "images/dog-keychain.webp"
   },
   {
     "name": "Heart Sticker",
     "pitch": "shiny and easily peel off to stick on anything flat",
     "label": "remodeled",
-    "image": ""
+    "image": "images/heart-sticker.jpeg"
   },
   {
     "name": "A book keychain",
     "pitch": "a keychain use to hang on backpacks/bags",
     "label": "new",
-    "image": ""
+    "image": "images/book-keychain.webp"
   }
 ]
